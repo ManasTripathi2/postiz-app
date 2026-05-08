@@ -390,7 +390,7 @@ export class IntegrationService {
         );
         const normalizedAnalytics =
           this._analyticsNormalizationService.normalize(
-            integration.providerIdentifier,
+            getIntegration.providerIdentifier,
             loadAnalytics
           );
         // TODO: integrate normalized analytics response layer
